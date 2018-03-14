@@ -1,4 +1,5 @@
 I ITERATSIOON
+
 Mis oli Hästi?
 - Meeskonna töö oli hea ja pigem organiseeritud.
 - TeamMeetingud toimusid kõik plaanipäraselt.
