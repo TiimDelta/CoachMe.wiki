@@ -1,1 +1,1 @@
-Siin on pilt CoachMe burndown chart'ist
+Sellel [lingil](https://drive.google.com/open?id=12Rn7Ncj_PsTQJ5akwb8iaKnnwKSeVQi5) on pilt CoachMe burndown chart'ist.
