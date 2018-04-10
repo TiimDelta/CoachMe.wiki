@@ -4,6 +4,7 @@ Meie tooteks on portaal, kuhu eratreenerid saavad lisada enda profiile (nime, em
 Teine iteratsioon:
 
 1) Kuna esimene iteratsioon läks meil üle kivide ja kändude, siis pidime esmalt tegelema esimese iteratsiooni puuduste likvideerimisega. 
+
   -treener saab lisada enda profiili
   -kasutaja näeb treenerite profiile
 2) Tegelesime andmebaasi loomise ja liidestamisega-> töötab
