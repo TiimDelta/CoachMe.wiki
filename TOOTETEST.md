@@ -9,7 +9,7 @@ Küsitlusest selgus:
 - **76%** vastanutest **on tundnud, et tahaks** trenni tehes enda kõrvale **eratreenerit**, kes juhendaks ja õpetaks
 - **73%** vastanutest** tunneb huvi veebilehe/app'i vastu**, kus on kõikide spordialade treenerid koos ja kust saab nende kontakt informatsiooni.
 
-Kokkuvõtvalt võib öelda, et inimeste huvi meie loodava toote vastu on suur ja projekti/veebilehe idee on ka reaalses elus täiesti rakendatav ja asjakohane.
+Kokkuvõtvalt võib öelda, et inimeste huvi meie loodava toote vastu on suur ja projekti/veebilehe idee on ka reaalses elus täiesti rakendatav ja asjakohane. Rohkem kui 50% vastanutest, kes ei ole kunagi eratreenerite teenuseid kasutanud, tõi põhjuseks, et eratreenereid on raske leida või nende kohta on vähe tagasisidet/kommentaare (ja teine 50% ei soovigi kasutada). Meie rakendus lahendabki justnimelt selle probleemi viies kokku eratrenni otsivad inimesed ja eratreenerid + iga treeneri kohta on võimalik jätta kommentaare.
 
 
 
