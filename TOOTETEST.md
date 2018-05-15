@@ -1,4 +1,4 @@
-Viisime läbi küsitluse, kus uurisime inimeste huvi eratreenerite vastu. Küsitluses osales 33 inimest. 
+Viisime läbi küsitluse, kus uurisime inimeste huvi eratreenerite ja meie loodava veebilehe vastu. Küsitluses osales 33 inimest. 
 
 Küsitlusest selgus:
 - **70%** vastanutest teeb trenni **2 või rohkem korda nädalas**
@@ -8,6 +8,8 @@ Küsitlusest selgus:
     - 48% vastanutest tõi põhjuseks, et **ei soovi** kasutada sellist teenust.
 - **76%** vastanutest **on tundnud, et tahaks** trenni tehes enda kõrvale **eratreenerit**, kes juhendaks ja õpetaks
 - **73%** vastanutest** tunneb huvi veebilehe/app'i vastu**, kus on kõikide spordialade treenerid koos ja kust saab nende kontakt informatsiooni.
+
+Kokkuvõtvalt võib öelda, et inimeste huvi meie loodava toote vastu on suur ja projekti/veebilehe idee on ka reaalses elus täiesti rakendatav ja asjakohane.
 
 
 
