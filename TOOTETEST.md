@@ -1,4 +1,11 @@
-Viisime läbi küsitluse, kus uurisime inimeste huvi eratreenerite vastu. 
+Viisime läbi küsitluse, kus uurisime inimeste huvi eratreenerite vastu. Küsitluses osales 33 inimest. 
 
 Küsitlusest selgus:
 - **70%** vastanutest teeb trenni **2 või rohkem korda nädalas**
+- **76%** vastanutest **ei ole kunagi kasutanud** eratreenerite teenuseid
+    -20% vastanutest tõi põhjuseks, et eratreenereid on **raske leida.**
+    -32% vastanutest tõi põhjuseks, et eratreenerite kohta on **vähe tagasisidet/kommentaare.**
+    -48% vastanutest tõi põhjuseks, et **ei soovi** kasutada sellist teenust.
+
+
+
