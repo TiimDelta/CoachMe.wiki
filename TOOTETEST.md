@@ -6,6 +6,8 @@ Küsitlusest selgus:
     - 20% vastanutest tõi põhjuseks, et eratreenereid on **raske leida.**
     - 32% vastanutest tõi põhjuseks, et eratreenerite kohta on **vähe tagasisidet/kommentaare.**
     - 48% vastanutest tõi põhjuseks, et **ei soovi** kasutada sellist teenust.
+- **76%** vastanutest **on tundnud, et tahaks** trenni tehes enda kõrvale **eratreenerit**, kes juhendaks ja õpetaks
+- **73%** vastanutest** tunneb huvi veebilehe/app'i vastu**, kus on kõikide spordialade treenerid koos ja kust saab nende kontakt informatsiooni.
 
 
 
