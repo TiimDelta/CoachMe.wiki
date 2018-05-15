@@ -1,17 +1,19 @@
 Meie tooteks on portaal, mis muudab eratreenerite otsimise ja leidmise mugavamaks ja lihtsamaks. Eratreenerid saavad veebilehele lisada enda profiile (nime, emaili, asukoha ja treeningu tüübi). Kasutajal on võimalus otsida omale sobivat treenerit treeningu tüübi, asukoha või nime järgi. Kasutajatel on veel võimalus treenerite kohta kommentaare jätta.
 
 Eelnevad iteratsioonid:
-- Kuna esimene iteratsioon läks meil üle kivide ja kändude, siis pidime esmalt tegelema esimese iteratsiooni puuduste likvideerimisega. 
-  - treener saab lisada enda profiili -> töötab
-  - kasutaja näeb treenerite profiile -> töötab
-- Tegelesime andmebaasi loomise ja liidestamisega-> töötab
-- Back- ja Frontendi omavaheline suhtlus -> töötab
-- Treenerite otsimine spordiala, asukoha ja nime järgi -> töötab
+- Veebilehe esialgne disain
+- Treener saab lisada enda profiili
+- Kasutaja näeb treenerite profiile
+- Andmebaasi loomine ja liidestamine
+- Back- ja Frontendi omavaheline suhtlus
+- Treenerite otsimine spordiala, asukoha ja nime järgi
  
 
-Kolmas iteratsioon:
+**Kolmas iteratsioon:**
 
 - Treenerite kohta kommentaaride lisamine (kommentaarid kuvatakse iga treeneri kohta eraldi kui vajutada treeneri profiili all olevale nupule "rohkem infot")
+- Erinevad täiustused eelmistes iteratsioonides tehtud töödes
+- Veebilehe disainilised muudatused ja täiustused
 - Unit testid
 - Sisselogimine/registreerimine/autentimine
 - Pildi lisamine treeneri profiili loomisel-> POOLELI (Pildi lisamine toimib frontendi tasemel, kuid andmebaasi ei salvestata ja seetõttu lisatud profiilile ei kuvata)
