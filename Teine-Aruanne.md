@@ -1,4 +1,4 @@
-Meie tooteks on portaal, kuhu eratreenerid saavad lisada enda profiile (nime, emaili, asukoha ja treeningu tüübi). Kasutajal on võimalus otsida omale sobivat treenerit treeningu tüübi, asukoha või nime järgi. Kasutajatel on veel võimalus treenereid hinnata ja nende kohta kommentaare jätta.
+Meie tooteks on portaal, kuhu eratreenerid saavad lisada enda profiile (nime, emaili, asukoha ja treeningu tüübi). Kasutajal on võimalus otsida omale sobivat treenerit treeningu tüübi, asukoha või nime järgi. Kasutajatel on veel võimalus treenerite kohta kommentaare jätta.
 
 
 Teine iteratsioon:
@@ -13,7 +13,7 @@ Teine iteratsioon:
 Edasine plaan:
 
 - Kommentaaride lisamine->pooleli
-- Treenerile hinnangu andmine
+- Pildi lisamine
 - Sisselogimine, registreerimine->alustatud
 - Unit testid
 
